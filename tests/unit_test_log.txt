@@ -1,0 +1,15 @@
+test_api_error (test_rag.TestRAG.test_api_error) ... ok
+test_cleaning (test_rag.TestRAG.test_cleaning) ... ok
+test_general_knowledge_refused (test_rag.TestRAG.test_general_knowledge_refused) ... ok
+test_invalid_id_refused (test_rag.TestRAG.test_invalid_id_refused) ... ok
+test_json (test_rag.TestRAG.test_json) ... ok
+test_missing_api_key (test_rag.TestRAG.test_missing_api_key) ... ok
+test_mock_groq_integration (test_rag.TestRAG.test_mock_groq_integration) ... ok
+test_null_id_refused (test_rag.TestRAG.test_null_id_refused) ... ok
+test_prompt (test_rag.TestRAG.test_prompt) ... ok
+test_topk (test_rag.TestRAG.test_topk) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.423s
+
+OK

@@ -1,0 +1,25 @@
+id,category,question,answer,keywords
+FAQ-001,Admissions,How do I apply for admission?,"Apply through the online admissions portal, upload the required documents, and submit the application form.",application procedure; enroll registration; admission process
+FAQ-002,Admissions,What documents are required for admission?,"Applicants must provide Class 10 and Class 12 marksheets, a government-issued ID, and a passport-size photograph.",admission documents certificates paperwork
+FAQ-003,Admissions,What is the B.Tech application fee?,"The B.Tech application fee is ₹1,000 and is non-refundable.",engineering registration cost application charges
+FAQ-004,Admissions,What is the eligibility for B.Tech admission?,"Applicants must have passed Class 12 with Physics, Chemistry, and Mathematics with at least 60% aggregate marks.",engineering eligibility qualification minimum marks
+FAQ-005,Academics,What is the duration of the B.Tech program?,The B.Tech program lasts four years and is divided into eight semesters.,engineering course length years semesters
+FAQ-006,Academics,What is the minimum attendance requirement?,Students must maintain at least 75% attendance in each course to be eligible for the semester examination.,minimum attendance percentage exam eligibility
+FAQ-007,Academics,When does the fall semester begin?,The fall semester begins on 15 July.,autumn semester start date academic term begins
+FAQ-008,Academics,How can I obtain a transcript?,Submit a transcript request at the examination office with your student ID. Processing takes five working days.,academic transcript request marks record
+FAQ-009,Library,What are the library opening hours?,The central library is open Monday to Saturday from 8:00 AM to 8:00 PM and is closed on Sunday.,library timings opening closing hours
+FAQ-010,Library,How many books can I borrow from the library?,Undergraduate students may borrow up to four books for 14 days.,library borrowing limit period books checkout
+FAQ-011,Library,What is the overdue library book fine?,The overdue fine is ₹2 per book per day.,library late return penalty fine overdue
+FAQ-012,Hostel,What is the annual hostel fee?,"The annual hostel accommodation fee is ₹85,000, including the mess charges.",hostel yearly price accommodation dormitory cost
+FAQ-013,Hostel,Is Wi-Fi available in the hostel?,Yes. Hostel residents have access to campus Wi-Fi in their rooms and common areas.,hostel internet wireless connectivity wifi
+FAQ-014,Hostel,What are the hostel check-in hours?,Hostel residents may check in between 9:00 AM and 5:00 PM on working days.,hostel arrival check in timings
+FAQ-015,Transport,Does the college provide bus transport?,Yes. College buses operate on designated city routes on working days.,college bus shuttle transportation commute
+FAQ-016,Transport,How much is the annual bus fee?,"The annual bus transport fee is ₹18,000.",bus annual fare cost transport charges
+FAQ-017,Scholarships,Is there a merit scholarship?,Students with at least 90% in Class 12 are eligible to apply for a merit scholarship covering 25% of tuition fees.,merit financial aid high marks scholarship tuition waiver
+FAQ-018,Placements,Does the college provide placement training?,"The placement cell offers aptitude practice, technical interview preparation, and mock interviews from the third year.",career training interview aptitude placements preparation
+FAQ-019,Facilities,Is medical assistance available on campus?,The campus health centre provides first aid and basic medical assistance from 9:00 AM to 5:00 PM on working days.,medical clinic nurse health centre first aid
+FAQ-020,Facilities,What sports facilities are available?,"The campus has a basketball court, badminton courts, a football ground, and an indoor gym.",campus sports games gym facilities
+FAQ-021,Fees,What is the annual B.Tech tuition fee?,"The annual B.Tech tuition fee is ₹1,20,000, excluding hostel and transport charges.",engineering annual tuition cost course fees
+FAQ-022,Student Services,How do I replace a lost student ID card?,Report the lost card at the student services office and submit a replacement request with a ₹200 fee.,lost identity card replacement duplicate id
+FAQ-023,Student Services,Where can I contact student support?,"Contact the student services desk at support@example.edu or visit the administration building, Room 104.",student support help desk contact email
+FAQ-024,Student Services,Is counselling available for students?,The student wellness centre offers confidential counselling by appointment on weekdays.,student counseling mental wellness appointments
